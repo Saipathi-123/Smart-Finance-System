@@ -11,3 +11,5 @@ venv/
 
 *.log
 .DS_Store
+data/*.db
+data/*.csv
